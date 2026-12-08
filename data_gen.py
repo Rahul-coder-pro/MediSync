@@ -3,7 +3,7 @@ import numpy as np
 from datetime import date, timedelta
 
 np.random.seed(42)
-TODAY = date(2026,12,8)
+TODAY = date(2026,12,7)
 
 facilities = pd.DataFrame({
     "facility": ["Facility A", "Facility B", "Facility C", "Facility D"],
